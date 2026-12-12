@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0180-consecutive-numbers](https://github.com/anuruddh-sharma71/leetcode/tree/master/0180-consecutive-numbers) |
+| [0585-investments-in-2016](https://github.com/anuruddh-sharma71/leetcode/tree/master/0585-investments-in-2016) |
 | [0619-biggest-single-number](https://github.com/anuruddh-sharma71/leetcode/tree/master/0619-biggest-single-number) |
 ## Array
 |  |
