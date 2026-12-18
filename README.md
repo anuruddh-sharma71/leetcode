@@ -163,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/anuruddh-sharma71/leetcode/tree/master/0013-roman-to-integer) |
+| [0050-powx-n](https://github.com/anuruddh-sharma71/leetcode/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/anuruddh-sharma71/leetcode/tree/master/0062-unique-paths) |
 | [0067-add-binary](https://github.com/anuruddh-sharma71/leetcode/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/anuruddh-sharma71/leetcode/tree/master/0069-sqrtx) |
@@ -217,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/anuruddh-sharma71/leetcode/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/anuruddh-sharma71/leetcode/tree/master/0206-reverse-linked-list) |
 | [0509-fibonacci-number](https://github.com/anuruddh-sharma71/leetcode/tree/master/0509-fibonacci-number) |
 ## Memoization
